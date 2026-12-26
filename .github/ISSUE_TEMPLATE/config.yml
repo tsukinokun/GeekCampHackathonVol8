@@ -1,0 +1,2 @@
+# true にすると、テンプレートを使わない空のIssueも作成できます
+blank_issues_enabled: false
